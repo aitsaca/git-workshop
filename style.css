@@ -17,13 +17,16 @@ body {
 }
 
 #contador {
-  font-size: 3rem;
+  color: #1d4ed8;
+  font-size: 4rem;
   font-weight: bold;
   margin: 1rem;
 }
 
 #boton {
-  background: #e2e8f0;
+  background: #2563eb;
+  color: white;
+  border-radius: 20px;
   border: 0;
   padding: 1rem 2rem;
   cursor: pointer;
